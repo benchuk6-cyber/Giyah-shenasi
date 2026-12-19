@@ -1,0 +1,111 @@
+[
+  {
+    "fa": "کاهو",
+    "en": "Lettuce",
+    "scientific": "Lactuca sativa",
+    "local_fa": "کاهو (نام منطقه‌ای دقیق ثبت نشده)",
+    "local_en": "Lettuce (regional name not confirmed)",
+    "food_fa": "برگ‌های کاهوی خوراکی پس از شست‌وشوی مناسب در سالاد مصرف می‌شوند.",
+    "food_en": "Leaves of cultivated food lettuce are eaten in salads when properly washed.",
+    "parts_fa": "برگ: مصرف خوراکی شناخته‌شده؛ ساقه و ریشه: توصیه مصرف ثبت نشده.",
+    "parts_en": "Leaves: recognized food; stem and root: no use guidance recorded.",
+    "directions_fa": "صرفاً برای کاهوی خوراکیِ دارای هویت تأییدشده؛ برگ‌ها را پیش از مصرف خوب بشویید.",
+    "directions_en": "Only for verified cultivated edible lettuce; wash leaves thoroughly before eating."
+  },
+  {
+    "fa": "رز",
+    "scientific": "Rosa spp.",
+    "care": "آفتاب مناسب و آبیاری متعادل",
+    "en": "Rosa spp.",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "نعناع",
+    "scientific": "Mentha spp.",
+    "care": "خاک مرطوب و نور کافی",
+    "en": "Mentha spp.",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "ریحان",
+    "scientific": "Ocimum basilicum",
+    "care": "نور زیاد و پرهیز از خشکی طولانی",
+    "en": "Ocimum basilicum",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "آلوئه ورا",
+    "scientific": "Aloe vera",
+    "care": "نور غیرمستقیم روشن و آبیاری کم",
+    "en": "Aloe vera",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "اسطوخودوس",
+    "scientific": "Lavandula angustifolia",
+    "care": "آفتاب کامل و زهکشی خوب",
+    "en": "Lavandula angustifolia",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "رزماری",
+    "scientific": "Salvia rosmarinus",
+    "care": "آفتاب زیاد و خاک با زهکشی مناسب",
+    "en": "Salvia rosmarinus",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "آفتابگردان",
+    "scientific": "Helianthus annuus",
+    "care": "آفتاب کامل و آبیاری منظم",
+    "en": "Helianthus annuus",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "گندم",
+    "scientific": "Triticum aestivum",
+    "care": "شرایط نگهداری بسته به اقلیم و مرحله رشد",
+    "en": "Triticum aestivum",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "گوجه‌فرنگی",
+    "scientific": "Solanum lycopersicum",
+    "care": "آفتاب زیاد و رطوبت یکنواخت خاک",
+    "en": "Solanum lycopersicum",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "خیار",
+    "scientific": "Cucumis sativus",
+    "care": "نور کافی و آبیاری منظم",
+    "en": "Cucumis sativus",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "کاکتوس",
+    "scientific": "Cactaceae (family)",
+    "care": "بسته به گونه، معمولاً خاک سبک و زهکشی مناسب",
+    "en": "Cactaceae (family)",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  },
+  {
+    "fa": "شمعدانی",
+    "scientific": "Pelargonium spp.",
+    "care": "نور زیاد و آبیاری پس از خشک شدن سطح خاک",
+    "en": "Pelargonium spp.",
+    "local_fa": "نام بومی منطقه‌ای ثبت نشده",
+    "local_en": "Regional name not verified"
+  }
+]
